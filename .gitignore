@@ -1,0 +1,20 @@
+# Ignore node_modules
+node_modules/
+npm-debug.log
+
+# Ignore Environment Variables
+.env
+.env.*
+
+# Ignore Large Files (like the Ubuntu ISO)
+*.iso
+
+# Ignore Generated Certificates and Keys
+*.key
+*.crt
+
+# Ignore Outdated/Redundant Documentation & Scripts 
+# (These are kept locally for reference but omitted from the Git repository)
+architecture.md
+tls_handshake_diagram.md
+generate_cert.js
